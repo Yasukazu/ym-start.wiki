@@ -1,5 +1,8 @@
+This trial is suspended because not worked.
+
 A trial to introduce a commenting system to articles.
-At the end of `layout.pug`:
+At the end of `layout.pug`.
+
 ```pug
     div(id="disqus_thread")
     script.
